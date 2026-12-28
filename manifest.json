@@ -1,0 +1,12 @@
+{
+    "name": "Custom Badges",
+    "description": "Shows Discord-style badges on your own profile. Only you see them, on your device. They are not real badges.",
+    "authors": [
+        {
+            "name": "kkaixzz"
+        }
+    ],
+    "version": "1.0.0",
+    "main": "index.js",
+    "hash": "bf8d21811f61151e8df6fe368164f3887ec3be8e67893d907775ea772471f492"
+}
